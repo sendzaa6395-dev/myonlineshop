@@ -1,0 +1,149 @@
+.terminal-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.terminal-header {
+  text-align: center;
+  margin-bottom: 30px;
+  border-bottom: 2px dashed #444444;
+  padding-bottom: 15px;
+}
+
+.terminal-header h1 {
+  font-size: 2rem;
+  color: #ffffff;
+  letter-spacing: 2px;
+}
+
+.terminal-header p {
+  color: #888888;
+  font-size: 0.85rem;
+  margin-top: 5px;
+}
+
+.dark-fashion-box {
+  background-color: #1a1a1a;
+  border: 1px solid #333333;
+  border-radius: 4px;
+  padding: 20px;
+}
+
+.section-title {
+  font-size: 1.2rem;
+  color: #ffffff;
+  margin-bottom: 20px;
+  border-left: 4px solid #ffffff;
+  padding-left: 10px;
+}
+
+.dark-grid-layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.dark-product-card {
+  background-color: #262626;
+  border: 1px solid #3a3a3a;
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.img-wrap-box {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background-color: #111111;
+  position: relative;
+}
+
+.img-wrap-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hot-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: #ff4444;
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 4px;
+  z-index: 10;
+}
+
+.info-wrap-box {
+  padding: 15px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.brand-label {
+  font-size: 0.75rem;
+  color: #888888;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.item-name-text {
+  font-size: 1rem;
+  color: #ffffff;
+  font-weight: 500;
+  line-clamp: 2;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.status-footer-box {
+  border-top: 1px solid #333333;
+  padding-top: 10px;
+  margin-top: 15px;
+}
+
+.stock-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.qty-count {
+  font-size: 0.85rem;
+  color: #cccccc;
+}
+
+.txt-ready {
+  background-color: #22c55e;
+  color: white;
+  font-size: 0.7rem;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.txt-out {
+  background-color: #ef4444;
+  color: white;
+  font-size: 0.7rem;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.date-sub-text {
+  font-size: 0.7rem;
+  color: #666666;
+}
